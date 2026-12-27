@@ -15,6 +15,7 @@ I work on **embedded and real-time software**, **sensor fusion** and **simulatio
 | **TEKNOFEST 2026 Fighting UAV** · [YU Anafarta Software Team](https://github.com/Anafarta-Software-Team) | Autonomous flight and mission software on NVIDIA Jetson; UDP links between aircraft, ground station and competition server. Team placed **15th**; **top 10** among university teams at EFES 2026. *(team code private)* | Python, Jetson, MAVLink, ArduPilot SITL, Gazebo |
 | **[Assessly](https://github.com/deensza/assessly)** | Automated programming-assignment grading platform: sandboxed execution in Docker, test-case grading, plagiarism and AI-code checks. | Flask, Next.js, PostgreSQL, Docker |
 | **[SkySat MLOps](https://github.com/deensza/skysat-mlops)** | Full ML lifecycle around a LoRA-tuned LLM: queue → GPU retraining → MLflow registry → FastAPI serving → Grafana monitoring and drift detection → CI/CD. | Python, MLflow, FastAPI, Docker, GitHub Actions |
+| **[Course Registration System](https://github.com/deensza/se4458-course-registration)** | Event-driven, serverless course registration on AWS: 14 Lambda functions orchestrated by two Step Functions workflows. DynamoDB transactions prevent overbooking and duplicate enrolments; includes retries, failure handling and a scheduled occupancy report. *([demo video](https://drive.google.com/file/d/18TRDYsWu0GFOB-Sg2N7983NRGcsijKze/view?usp=sharing))* | AWS Lambda, Step Functions, EventBridge, DynamoDB, S3, CloudFormation, Python |
 | **[Billing Assistant](https://github.com/deensza/se4458-billing-assistant)** | AI agent with tool calling, an MCP server, a JWT-secured REST API and a Kong API gateway, deployed on Azure. | FastAPI, PostgreSQL, Kong, MCP, Azure |
 | **[Playlist API](https://github.com/deensza/se4458-playlist-api)** | REST API with search, filtering, sorting, pagination and Swagger docs, deployed on Render. | .NET 8, C# |
 
@@ -30,6 +31,6 @@ I work on **embedded and real-time software**, **sensor fusion** and **simulatio
 - **Embedded & real-time:** NVIDIA Jetson · Linux · UDP / socket programming · sensor fusion · Kalman filtering
 - **Robotics & simulation:** PX4 · ArduPilot · MAVLink · MAVProxy · ROS 2 · Gazebo · SITL
 - **AI & vision:** YOLO · OpenCV · reinforcement learning (PPO/SAC)
-- **Backend & DevOps:** Flask · FastAPI · .NET · PostgreSQL · MySQL · Docker · GitHub Actions · Azure
+- **Backend & DevOps:** Flask · FastAPI · .NET · PostgreSQL · MySQL · Docker · GitHub Actions · Azure · AWS (Lambda, Step Functions, DynamoDB)
 
 🌍 Turkish (native) · English (upper-intermediate) · French (elementary)
